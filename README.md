@@ -1,2 +1,2 @@
-# best_fire_classification
+# classification_of_fire
 
